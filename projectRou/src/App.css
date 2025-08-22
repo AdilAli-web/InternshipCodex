@@ -1,0 +1,8 @@
+ @import "tailwindcss";
+ .lih:hover{
+
+  /* font-weight: 600; */
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  transform: translate(-11px);
+ }
