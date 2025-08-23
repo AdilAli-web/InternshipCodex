@@ -56,6 +56,37 @@ It includes pages like **Home, Services, Contact, About, and Login**, with a smo
 
 
 
+# 🌍 React Language Translator
+
+A modern **React translation app** built with **Tailwind CSS**, **React Toastify**, and the free **MyMemory Translation API**.  
+It lets users enter text, choose source & target languages, and instantly translate with a stylish, animated UI.
+
+---
+
+## 🚀 Features
+
+- 🌟 Welcome popup animation when website loads  
+- 📝 Input box for entering text  
+- 🌐 Choose **source** and **target** languages  
+- 🔄 Swap languages with a single click  
+- ⚡ Uses **MyMemory API** for real-time translation  
+- 🎨 Stylish glassmorphism design with Tailwind CSS  
+- ✅ Success & error messages with toast notifications  
+- 📱 Fully responsive layout  
+
+---
+
+## 🛠️ Tech Stack
+
+- **React 18** (functional components + hooks)  
+- **React Toastify** (for notifications)  
+- **Tailwind CSS** (for styling + animations)  
+- **MyMemory API** (for translation)  
+
+---
+
+## 📂 Project Structure
+
 
 
 
